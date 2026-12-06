@@ -34,6 +34,13 @@ runs/
 .env
 .env.*
 !.env.example
+/.aws/
+.netrc
+*.pem
+*.key
+
+# Local agent instructions
+/AGENTS.md
 
 # IDE and OS
 .vscode/
