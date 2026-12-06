@@ -1,0 +1,174 @@
+{
+  "inference_seconds": 530.4069808099998,
+  "generation_seconds": 529.7191421780012,
+  "generated_tokens": 30966,
+  "generated_tokens_per_second": 58.45739286045002,
+  "termination_counts": {
+    "eos": 498,
+    "max_new_tokens": 2
+  },
+  "peak_cuda_allocated_bytes": 2617918976,
+  "peak_cuda_reserved_bytes": 4225761280,
+  "batches": [
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 897,
+      "generation_seconds": 19.088869934000286
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 872,
+      "generation_seconds": 11.386387812000066
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 591,
+      "generation_seconds": 16.0075058970001
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 660,
+      "generation_seconds": 16.44917634500007
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 928,
+      "generation_seconds": 14.731825743000172
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 635,
+      "generation_seconds": 16.365659074999712
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 727,
+      "generation_seconds": 18.683952026000043
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 830,
+      "generation_seconds": 13.66589902700025
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 752,
+      "generation_seconds": 9.115091412999845
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 510,
+      "generation_seconds": 12.700407099000131
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 945,
+      "generation_seconds": 11.453555524999956
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 625,
+      "generation_seconds": 15.166795269999966
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 831,
+      "generation_seconds": 13.928135599000143
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 742,
+      "generation_seconds": 14.248940277000202
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 565,
+      "generation_seconds": 16.41997824200007
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 598,
+      "generation_seconds": 20.125809405999917
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 726,
+      "generation_seconds": 22.22028150699998
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 763,
+      "generation_seconds": 15.83477652800002
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 850,
+      "generation_seconds": 23.7238975209998
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 928,
+      "generation_seconds": 22.32974551799998
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 804,
+      "generation_seconds": 20.839025649000178
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 689,
+      "generation_seconds": 10.600797294000131
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 590,
+      "generation_seconds": 20.982720921000237
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 894,
+      "generation_seconds": 20.979030858999977
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 781,
+      "generation_seconds": 13.527061181000136
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 933,
+      "generation_seconds": 17.48224081599983
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 909,
+      "generation_seconds": 24.51935410499982
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 763,
+      "generation_seconds": 14.94105348200037
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 685,
+      "generation_seconds": 15.019611738000094
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 669,
+      "generation_seconds": 15.114852106999933
+    },
+    {
+      "n_examples": 16,
+      "padded_input_tokens": 702,
+      "generation_seconds": 23.816754370000126
+    },
+    {
+      "n_examples": 4,
+      "padded_input_tokens": 586,
+      "generation_seconds": 8.249949891999677
+    }
+  ]
+}
