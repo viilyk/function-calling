@@ -1,0 +1,9 @@
+# Proposed for Kaggle Linux x86_64 with an NVIDIA T4 or newer.
+# Keep the Kaggle-provided CUDA-enabled PyTorch (2.4+), driver and CUDA runtime.
+# Use this file separately from requirements-data.txt.
+accelerate==1.13.0
+bitsandbytes==0.49.2
+jinja2==3.1.6
+peft==0.19.1
+tqdm==4.70.1
+transformers==5.2.0
