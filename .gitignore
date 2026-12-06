@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/*
+!data/README.md
+!data/.gitkeep
+
+# Training artifacts
+outputs/*
+!outputs/.gitkeep
+checkpoints/
+wandb/
+runs/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
