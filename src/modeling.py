@@ -13,7 +13,7 @@ def require_cuda():
         raise RuntimeError("Install CUDA PyTorch in the GPU environment.") from exc
 
     if not torch.version.cuda or not torch.cuda.is_available():
-        raise RuntimeError("Evaluation requires a CUDA-enabled PyTorch build and an NVIDIA GPU.")
+        raise RuntimeError("This operation requires a CUDA-enabled PyTorch build and an NVIDIA GPU.")
     return torch
 
 
