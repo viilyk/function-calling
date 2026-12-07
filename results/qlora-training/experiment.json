@@ -1,0 +1,123 @@
+{
+  "compatibility": {
+    "training": {
+      "num_train_epochs": 3,
+      "max_steps": -1,
+      "per_device_train_batch_size": 8,
+      "per_device_eval_batch_size": 2,
+      "gradient_accumulation_steps": 2,
+      "optim": "adamw_torch",
+      "learning_rate": 0.0002,
+      "lr_scheduler_type": "cosine",
+      "warmup_steps": 0.03,
+      "gradient_checkpointing": true,
+      "gradient_checkpointing_kwargs": {
+        "use_reentrant": false
+      },
+      "seed": 42,
+      "logging_steps": 20,
+      "logging_nan_inf_filter": false,
+      "eval_strategy": "steps",
+      "eval_steps": 100,
+      "save_strategy": "steps",
+      "save_steps": 100,
+      "save_total_limit": 3,
+      "load_best_model_at_end": true,
+      "metric_for_best_model": "eval_loss",
+      "greater_is_better": false,
+      "restore_callback_states_from_checkpoint": true,
+      "report_to": "none",
+      "prediction_loss_only": true,
+      "max_length": 1024,
+      "packing": false,
+      "padding_free": false,
+      "completion_only_loss": true,
+      "loss_type": "nll",
+      "bf16": false,
+      "fp16": true
+    },
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "bias": "none",
+      "task_type": "CAUSAL_LM",
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "quantization": {
+      "load_in_4bit": true,
+      "quant_type": "nf4",
+      "double_quant": true
+    },
+    "effective_batch_size": 16,
+    "model": {
+      "id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    },
+    "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dataset": {
+      "id": "Salesforce/xlam-function-calling-60k",
+      "revision": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+      "split": "train"
+    },
+    "splits": {
+      "train": {
+        "n_examples": 5000,
+        "sha256": "2bdadeb605236dd4afe6bc21b392756b473bceb4acd2985bd96e94e1138d7c61"
+      },
+      "validation": {
+        "n_examples": 500,
+        "sha256": "69661d84b81b748a4171cbb8b4a8ce3b6d70e50d1b6a5e1810d1124d836e1e9d"
+      }
+    },
+    "dependencies": {
+      "python": "3.13.16",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.26.0",
+      "trl": "1.15.0",
+      "datasets": "5.2.0",
+      "accelerate": "1.13.0",
+      "peft": "0.19.1",
+      "bitsandbytes": "0.49.2",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.6.0",
+      "jinja2": "3.1.6",
+      "safetensors": "0.8.0"
+    }
+  },
+  "gpu": {
+    "device": "cuda:0",
+    "gpu_name": "Tesla T4",
+    "compute_capability": [
+      7,
+      5
+    ],
+    "total_memory_bytes": 15636037632,
+    "cuda_build_version": "13.0",
+    "compute_dtype": "torch.float16"
+  },
+  "trainable_parameters": 18464768,
+  "total_parameters": 1562179072,
+  "label_verification": {
+    "train": {
+      "verified_examples": 5000,
+      "collated_examples": 2,
+      "max_sequence_tokens": 1023,
+      "supervised_tokens": 258158
+    },
+    "validation": {
+      "verified_examples": 500,
+      "collated_examples": 2,
+      "max_sequence_tokens": 1004,
+      "supervised_tokens": 25452
+    }
+  }
+}

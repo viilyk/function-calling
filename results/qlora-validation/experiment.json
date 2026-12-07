@@ -1,0 +1,69 @@
+{
+  "mode": "lora",
+  "adapter_path": "/kaggle/working/outputs/qlora-full/adapter",
+  "split": "validation",
+  "limit": null,
+  "n_examples": 500,
+  "prepared_data_dir": "/kaggle/working/data/prepared",
+  "prepared_data_config": {
+    "seed": 42,
+    "max_length": 1024,
+    "max_new_tokens": 256,
+    "n_train": 5000,
+    "n_val": 500,
+    "n_test": 500,
+    "group_by": "stripped_query"
+  },
+  "dataset": {
+    "id": "Salesforce/xlam-function-calling-60k",
+    "revision": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+    "split": "train"
+  },
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "quantization": {
+    "load_in_4bit": true,
+    "quant_type": "nf4",
+    "double_quant": true
+  },
+  "generation": {
+    "batch_size": 16,
+    "strategy": "greedy",
+    "max_new_tokens": 256,
+    "use_cache": true,
+    "padding_side": "left",
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "model_context_tokens": 32768
+  },
+  "dependencies": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.26.0",
+    "accelerate": "1.13.0",
+    "bitsandbytes": "0.49.2",
+    "peft": "0.19.1",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.6.0",
+    "jinja2": "3.1.6",
+    "safetensors": "0.8.0",
+    "tqdm": "4.70.1"
+  },
+  "gpu": {
+    "device": "cuda:0",
+    "gpu_name": "Tesla T4",
+    "compute_capability": [
+      7,
+      5
+    ],
+    "total_memory_bytes": 15636037632,
+    "cuda_build_version": "13.0",
+    "compute_dtype": "torch.float16"
+  }
+}

@@ -1,0 +1,446 @@
+{
+  "strict": {
+    "n_examples": 500,
+    "json_valid": 0.994,
+    "format_valid": 0.994,
+    "name_correct": 0.978,
+    "exact_match": 0.802,
+    "call_count_correct": 0.9919517102615694,
+    "unknown_tool": 0.002012072434607646,
+    "unknown_argument": 0.0020161290322580645
+  },
+  "reference_compatible": {
+    "n_examples": 500,
+    "json_valid": 0.994,
+    "name_correct": 0.978,
+    "exact_match": 0.802
+  },
+  "subsets": {
+    "calling_scenario": {
+      "multiple_distinct_tools": {
+        "strict": {
+          "n_examples": 148,
+          "json_valid": 0.9932432432432432,
+          "format_valid": 0.9932432432432432,
+          "name_correct": 0.9662162162162162,
+          "exact_match": 0.7094594594594594,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 148,
+          "json_valid": 0.9932432432432432,
+          "name_correct": 0.9662162162162162,
+          "exact_match": 0.7094594594594594
+        }
+      },
+      "multiple_tools_with_repeated_calls": {
+        "strict": {
+          "n_examples": 13,
+          "json_valid": 0.9230769230769231,
+          "format_valid": 0.9230769230769231,
+          "name_correct": 0.9230769230769231,
+          "exact_match": 0.6153846153846154,
+          "call_count_correct": 0.9166666666666666,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 13,
+          "json_valid": 0.9230769230769231,
+          "name_correct": 0.9230769230769231,
+          "exact_match": 0.6153846153846154
+        }
+      },
+      "repeated_single_tool": {
+        "strict": {
+          "n_examples": 84,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.9761904761904762,
+          "exact_match": 0.7738095238095238,
+          "call_count_correct": 0.9761904761904762,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 84,
+          "json_valid": 1.0,
+          "name_correct": 0.9761904761904762,
+          "exact_match": 0.7738095238095238
+        }
+      },
+      "single_call": {
+        "strict": {
+          "n_examples": 255,
+          "json_valid": 0.996078431372549,
+          "format_valid": 0.996078431372549,
+          "name_correct": 0.9882352941176471,
+          "exact_match": 0.8745098039215686,
+          "call_count_correct": 0.9960629921259843,
+          "unknown_tool": 0.003937007874015748,
+          "unknown_argument": 0.003952569169960474
+        },
+        "reference_compatible": {
+          "n_examples": 255,
+          "json_valid": 0.996078431372549,
+          "name_correct": 0.9882352941176471,
+          "exact_match": 0.8745098039215686
+        }
+      }
+    },
+    "distractor_tool_names": {
+      "absent": {
+        "strict": {
+          "n_examples": 199,
+          "json_valid": 0.9949748743718593,
+          "format_valid": 0.9949748743718593,
+          "name_correct": 0.9849246231155779,
+          "exact_match": 0.7738693467336684,
+          "call_count_correct": 0.98989898989899,
+          "unknown_tool": 0.005050505050505051,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 199,
+          "json_valid": 0.9949748743718593,
+          "name_correct": 0.9849246231155779,
+          "exact_match": 0.7738693467336684
+        }
+      },
+      "present": {
+        "strict": {
+          "n_examples": 301,
+          "json_valid": 0.9933554817275747,
+          "format_valid": 0.9933554817275747,
+          "name_correct": 0.973421926910299,
+          "exact_match": 0.8205980066445183,
+          "call_count_correct": 0.9933110367892977,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0033444816053511705
+        },
+        "reference_compatible": {
+          "n_examples": 301,
+          "json_valid": 0.9933554817275747,
+          "name_correct": 0.973421926910299,
+          "exact_match": 0.8205980066445183
+        }
+      }
+    },
+    "reference_tools_unseen_in_training_prompts": {
+      "any": {
+        "strict": {
+          "n_examples": 27,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 1.0,
+          "exact_match": 0.6666666666666666,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 27,
+          "json_valid": 1.0,
+          "name_correct": 1.0,
+          "exact_match": 0.6666666666666666
+        }
+      },
+      "none": {
+        "strict": {
+          "n_examples": 473,
+          "json_valid": 0.9936575052854123,
+          "format_valid": 0.9936575052854123,
+          "name_correct": 0.9767441860465116,
+          "exact_match": 0.8097251585623678,
+          "call_count_correct": 0.9914893617021276,
+          "unknown_tool": 0.002127659574468085,
+          "unknown_argument": 0.0021321961620469083
+        },
+        "reference_compatible": {
+          "n_examples": 473,
+          "json_valid": 0.9936575052854123,
+          "name_correct": 0.9767441860465116,
+          "exact_match": 0.8097251585623678
+        }
+      }
+    },
+    "reference_tools_unseen_in_training_calls": {
+      "any": {
+        "strict": {
+          "n_examples": 61,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.9836065573770492,
+          "exact_match": 0.7049180327868853,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 61,
+          "json_valid": 1.0,
+          "name_correct": 0.9836065573770492,
+          "exact_match": 0.7049180327868853
+        }
+      },
+      "none": {
+        "strict": {
+          "n_examples": 439,
+          "json_valid": 0.9931662870159453,
+          "format_valid": 0.9931662870159453,
+          "name_correct": 0.9772209567198178,
+          "exact_match": 0.8154897494305239,
+          "call_count_correct": 0.9908256880733946,
+          "unknown_tool": 0.0022935779816513763,
+          "unknown_argument": 0.0022988505747126436
+        },
+        "reference_compatible": {
+          "n_examples": 439,
+          "json_valid": 0.9931662870159453,
+          "name_correct": 0.9772209567198178,
+          "exact_match": 0.8154897494305239
+        }
+      }
+    },
+    "available_tool_definitions": {
+      "1": {
+        "strict": {
+          "n_examples": 135,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.9925925925925926,
+          "exact_match": 0.8518518518518519,
+          "call_count_correct": 0.9851851851851852,
+          "unknown_tool": 0.007407407407407408,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 135,
+          "json_valid": 1.0,
+          "name_correct": 0.9925925925925926,
+          "exact_match": 0.8518518518518519
+        }
+      },
+      "2": {
+        "strict": {
+          "n_examples": 105,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.9809523809523809,
+          "exact_match": 0.7238095238095238,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 105,
+          "json_valid": 1.0,
+          "name_correct": 0.9809523809523809,
+          "exact_match": 0.7238095238095238
+        }
+      },
+      "3": {
+        "strict": {
+          "n_examples": 102,
+          "json_valid": 0.9901960784313726,
+          "format_valid": 0.9901960784313726,
+          "name_correct": 0.9803921568627451,
+          "exact_match": 0.8137254901960784,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.009900990099009901
+        },
+        "reference_compatible": {
+          "n_examples": 102,
+          "json_valid": 0.9901960784313726,
+          "name_correct": 0.9803921568627451,
+          "exact_match": 0.8137254901960784
+        }
+      },
+      "4": {
+        "strict": {
+          "n_examples": 108,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.9629629629629629,
+          "exact_match": 0.8055555555555556,
+          "call_count_correct": 0.9814814814814815,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 108,
+          "json_valid": 1.0,
+          "name_correct": 0.9629629629629629,
+          "exact_match": 0.8055555555555556
+        }
+      },
+      "5": {
+        "strict": {
+          "n_examples": 22,
+          "json_valid": 0.9545454545454546,
+          "format_valid": 0.9545454545454546,
+          "name_correct": 0.9545454545454546,
+          "exact_match": 0.8181818181818182,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 22,
+          "json_valid": 0.9545454545454546,
+          "name_correct": 0.9545454545454546,
+          "exact_match": 0.8181818181818182
+        }
+      },
+      "6": {
+        "strict": {
+          "n_examples": 11,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 1.0,
+          "exact_match": 0.8181818181818182,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 11,
+          "json_valid": 1.0,
+          "name_correct": 1.0,
+          "exact_match": 0.8181818181818182
+        }
+      },
+      "7": {
+        "strict": {
+          "n_examples": 10,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 1.0,
+          "exact_match": 0.7,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 10,
+          "json_valid": 1.0,
+          "name_correct": 1.0,
+          "exact_match": 0.7
+        }
+      },
+      "8": {
+        "strict": {
+          "n_examples": 7,
+          "json_valid": 0.8571428571428571,
+          "format_valid": 0.8571428571428571,
+          "name_correct": 0.8571428571428571,
+          "exact_match": 0.8571428571428571,
+          "call_count_correct": 1.0,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 7,
+          "json_valid": 0.8571428571428571,
+          "name_correct": 0.8571428571428571,
+          "exact_match": 0.8571428571428571
+        }
+      }
+    },
+    "reference_completion_tokens": {
+      "0-32": {
+        "strict": {
+          "n_examples": 140,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.9857142857142858,
+          "exact_match": 0.9357142857142857,
+          "call_count_correct": 0.9928571428571429,
+          "unknown_tool": 0.007142857142857143,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 140,
+          "json_valid": 1.0,
+          "name_correct": 0.9857142857142858,
+          "exact_match": 0.9357142857142857
+        }
+      },
+      "129-256": {
+        "strict": {
+          "n_examples": 9,
+          "json_valid": 0.7777777777777778,
+          "format_valid": 0.7777777777777778,
+          "name_correct": 0.7777777777777778,
+          "exact_match": 0.1111111111111111,
+          "call_count_correct": 0.8571428571428571,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 9,
+          "json_valid": 0.7777777777777778,
+          "name_correct": 0.7777777777777778,
+          "exact_match": 0.1111111111111111
+        }
+      },
+      "257+": {
+        "strict": {
+          "n_examples": 1,
+          "json_valid": 0.0,
+          "format_valid": 0.0,
+          "name_correct": 0.0,
+          "exact_match": 0.0,
+          "call_count_correct": null,
+          "unknown_tool": null,
+          "unknown_argument": null
+        },
+        "reference_compatible": {
+          "n_examples": 1,
+          "json_valid": 0.0,
+          "name_correct": 0.0,
+          "exact_match": 0.0
+        }
+      },
+      "33-64": {
+        "strict": {
+          "n_examples": 250,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.988,
+          "exact_match": 0.796,
+          "call_count_correct": 0.996,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.004
+        },
+        "reference_compatible": {
+          "n_examples": 250,
+          "json_valid": 1.0,
+          "name_correct": 0.988,
+          "exact_match": 0.796
+        }
+      },
+      "65-128": {
+        "strict": {
+          "n_examples": 100,
+          "json_valid": 1.0,
+          "format_valid": 1.0,
+          "name_correct": 0.97,
+          "exact_match": 0.7,
+          "call_count_correct": 0.99,
+          "unknown_tool": 0.0,
+          "unknown_argument": 0.0
+        },
+        "reference_compatible": {
+          "n_examples": 100,
+          "json_valid": 1.0,
+          "name_correct": 0.97,
+          "exact_match": 0.7
+        }
+      }
+    }
+  }
+}
