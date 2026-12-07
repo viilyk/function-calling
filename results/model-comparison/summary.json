@@ -1,0 +1,373 @@
+{
+  "split": "validation",
+  "n_examples": 500,
+  "validation_used_for_checkpoint_selection": true,
+  "paired": {
+    "incorrect_in_both": 98,
+    "corrected": 361,
+    "regressions": 1,
+    "correct_in_both": 40
+  },
+  "bootstrap": {
+    "seed": 42,
+    "draws": 10000,
+    "query_groups": 482,
+    "improvement_pp": 72.00000000000001,
+    "ci_95_pp": [
+      67.66467065868264,
+      76.09561752988047
+    ]
+  },
+  "relative_strict_exact_match_error_reduction": 0.7843137254901962,
+  "quality": [
+    {
+      "scoring": "strict",
+      "metric": "json_valid",
+      "Baseline (%)": 57.599999999999994,
+      "QLoRA (%)": 99.4,
+      "change (pp)": 41.80000000000001,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "strict",
+      "metric": "format_valid",
+      "Baseline (%)": 13.4,
+      "QLoRA (%)": 99.4,
+      "change (pp)": 86.0,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "strict",
+      "metric": "name_correct",
+      "Baseline (%)": 12.6,
+      "QLoRA (%)": 97.8,
+      "change (pp)": 85.2,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "strict",
+      "metric": "exact_match",
+      "Baseline (%)": 8.200000000000001,
+      "QLoRA (%)": 80.2,
+      "change (pp)": 72.0,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "reference_compatible",
+      "metric": "json_valid",
+      "Baseline (%)": 75.6,
+      "QLoRA (%)": 99.4,
+      "change (pp)": 23.80000000000001,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "reference_compatible",
+      "metric": "name_correct",
+      "Baseline (%)": 43.2,
+      "QLoRA (%)": 97.8,
+      "change (pp)": 54.599999999999994,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "reference_compatible",
+      "metric": "exact_match",
+      "Baseline (%)": 30.599999999999998,
+      "QLoRA (%)": 80.2,
+      "change (pp)": 49.60000000000001,
+      "Baseline n": 500,
+      "QLoRA n": 500
+    },
+    {
+      "scoring": "strict diagnostics",
+      "metric": "call_count_correct",
+      "Baseline (%)": 88.05970149253731,
+      "QLoRA (%)": 99.19517102615694,
+      "change (pp)": 11.135469533619627,
+      "Baseline n": 67,
+      "QLoRA n": 497
+    },
+    {
+      "scoring": "strict diagnostics",
+      "metric": "unknown_tool",
+      "Baseline (%)": 0.0,
+      "QLoRA (%)": 0.2012072434607646,
+      "change (pp)": 0.2012072434607646,
+      "Baseline n": 67,
+      "QLoRA n": 497
+    },
+    {
+      "scoring": "strict diagnostics",
+      "metric": "unknown_argument",
+      "Baseline (%)": 0.0,
+      "QLoRA (%)": 0.20161290322580644,
+      "change (pp)": 0.20161290322580644,
+      "Baseline n": 67,
+      "QLoRA n": 496
+    }
+  ],
+  "performance": {
+    "Baseline": {
+      "Inference (s)": 530.4069808099998,
+      "Generation (s)": 529.7191421780012,
+      "Examples/s": 0.9426723593200744,
+      "Generated tokens/s": 58.45739286045002,
+      "Generated tokens": 30966.0,
+      "Mean generated tokens/example": 61.932,
+      "Terminated at token limit": 2.0,
+      "Peak allocated (GiB)": 2.438127040863037,
+      "Peak reserved (GiB)": 3.935546875
+    },
+    "QLoRA": {
+      "Inference (s)": 601.2872540549997,
+      "Generation (s)": 600.8157168649996,
+      "Examples/s": 0.8315493079689745,
+      "Generated tokens/s": 41.20398202825735,
+      "Generated tokens": 24756.0,
+      "Mean generated tokens/example": 49.512,
+      "Terminated at token limit": 2.0,
+      "Peak allocated (GiB)": 3.3504576683044434,
+      "Peak reserved (GiB)": 5.7109375
+    }
+  },
+  "subsets": [
+    {
+      "subset": "Calling scenario",
+      "group": "multiple distinct tools",
+      "n": 148,
+      "Baseline EM (%)": 12.837837837837837,
+      "QLoRA EM (%)": 70.94594594594594,
+      "change (pp)": 58.1081081081081,
+      "sparse": false
+    },
+    {
+      "subset": "Calling scenario",
+      "group": "multiple tools with repeated calls",
+      "n": 13,
+      "Baseline EM (%)": 30.76923076923077,
+      "QLoRA EM (%)": 61.53846153846154,
+      "change (pp)": 30.76923076923077,
+      "sparse": true
+    },
+    {
+      "subset": "Calling scenario",
+      "group": "repeated single tool",
+      "n": 84,
+      "Baseline EM (%)": 17.857142857142858,
+      "QLoRA EM (%)": 77.38095238095238,
+      "change (pp)": 59.52380952380952,
+      "sparse": false
+    },
+    {
+      "subset": "Calling scenario",
+      "group": "single call",
+      "n": 255,
+      "Baseline EM (%)": 1.1764705882352942,
+      "QLoRA EM (%)": 87.45098039215686,
+      "change (pp)": 86.27450980392157,
+      "sparse": false
+    },
+    {
+      "subset": "Distractor tool names",
+      "group": "absent",
+      "n": 199,
+      "Baseline EM (%)": 15.07537688442211,
+      "QLoRA EM (%)": 77.38693467336684,
+      "change (pp)": 62.311557788944725,
+      "sparse": false
+    },
+    {
+      "subset": "Distractor tool names",
+      "group": "present",
+      "n": 301,
+      "Baseline EM (%)": 3.6544850498338874,
+      "QLoRA EM (%)": 82.05980066445183,
+      "change (pp)": 78.40531561461793,
+      "sparse": false
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "1",
+      "n": 135,
+      "Baseline EM (%)": 11.851851851851853,
+      "QLoRA EM (%)": 85.18518518518519,
+      "change (pp)": 73.33333333333334,
+      "sparse": false
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "2",
+      "n": 105,
+      "Baseline EM (%)": 10.476190476190476,
+      "QLoRA EM (%)": 72.38095238095238,
+      "change (pp)": 61.904761904761905,
+      "sparse": false
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "3",
+      "n": 102,
+      "Baseline EM (%)": 7.8431372549019605,
+      "QLoRA EM (%)": 81.37254901960785,
+      "change (pp)": 73.52941176470588,
+      "sparse": false
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "4",
+      "n": 108,
+      "Baseline EM (%)": 5.555555555555555,
+      "QLoRA EM (%)": 80.55555555555556,
+      "change (pp)": 75.0,
+      "sparse": false
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "5",
+      "n": 22,
+      "Baseline EM (%)": 0.0,
+      "QLoRA EM (%)": 81.81818181818183,
+      "change (pp)": 81.81818181818183,
+      "sparse": false
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "6",
+      "n": 11,
+      "Baseline EM (%)": 0.0,
+      "QLoRA EM (%)": 81.81818181818183,
+      "change (pp)": 81.81818181818183,
+      "sparse": true
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "7",
+      "n": 10,
+      "Baseline EM (%)": 0.0,
+      "QLoRA EM (%)": 70.0,
+      "change (pp)": 70.0,
+      "sparse": true
+    },
+    {
+      "subset": "Available tool definitions",
+      "group": "8",
+      "n": 7,
+      "Baseline EM (%)": 0.0,
+      "QLoRA EM (%)": 85.71428571428571,
+      "change (pp)": 85.71428571428571,
+      "sparse": true
+    },
+    {
+      "subset": "Reference completion tokens",
+      "group": "0-32",
+      "n": 140,
+      "Baseline EM (%)": 2.142857142857143,
+      "QLoRA EM (%)": 93.57142857142857,
+      "change (pp)": 91.42857142857143,
+      "sparse": false
+    },
+    {
+      "subset": "Reference completion tokens",
+      "group": "33-64",
+      "n": 250,
+      "Baseline EM (%)": 8.4,
+      "QLoRA EM (%)": 79.60000000000001,
+      "change (pp)": 71.2,
+      "sparse": false
+    },
+    {
+      "subset": "Reference completion tokens",
+      "group": "65-128",
+      "n": 100,
+      "Baseline EM (%)": 17.0,
+      "QLoRA EM (%)": 70.0,
+      "change (pp)": 53.0,
+      "sparse": false
+    },
+    {
+      "subset": "Reference completion tokens",
+      "group": "129-256",
+      "n": 9,
+      "Baseline EM (%)": 0.0,
+      "QLoRA EM (%)": 11.11111111111111,
+      "change (pp)": 11.11111111111111,
+      "sparse": true
+    },
+    {
+      "subset": "Reference completion tokens",
+      "group": "257+",
+      "n": 1,
+      "Baseline EM (%)": 0.0,
+      "QLoRA EM (%)": 0.0,
+      "change (pp)": 0.0,
+      "sparse": true
+    },
+    {
+      "subset": "Reference names unseen in fine-tuning prompts",
+      "group": "any",
+      "n": 27,
+      "Baseline EM (%)": 3.7037037037037033,
+      "QLoRA EM (%)": 66.66666666666666,
+      "change (pp)": 62.962962962962955,
+      "sparse": false
+    },
+    {
+      "subset": "Reference names unseen in fine-tuning prompts",
+      "group": "none",
+      "n": 473,
+      "Baseline EM (%)": 8.456659619450317,
+      "QLoRA EM (%)": 80.97251585623678,
+      "change (pp)": 72.51585623678646,
+      "sparse": false
+    },
+    {
+      "subset": "Reference names unseen in fine-tuning calls",
+      "group": "any",
+      "n": 61,
+      "Baseline EM (%)": 8.19672131147541,
+      "QLoRA EM (%)": 70.49180327868852,
+      "change (pp)": 62.295081967213115,
+      "sparse": false
+    },
+    {
+      "subset": "Reference names unseen in fine-tuning calls",
+      "group": "none",
+      "n": 439,
+      "Baseline EM (%)": 8.200455580865604,
+      "QLoRA EM (%)": 81.54897494305239,
+      "change (pp)": 73.34851936218678,
+      "sparse": false
+    }
+  ],
+  "high_level_errors": {
+    "Baseline": {
+      "Invalid JSON": 212,
+      "Valid JSON with invalid call structure": 221,
+      "Incorrect function-name set": 4,
+      "Correct function-name set but failed Exact Match": 22,
+      "Exact Match": 41
+    },
+    "QLoRA": {
+      "Invalid JSON": 3,
+      "Valid JSON with invalid call structure": 0,
+      "Incorrect function-name set": 8,
+      "Correct function-name set but failed Exact Match": 88,
+      "Exact Match": 401
+    }
+  },
+  "qlora_argument_diagnostics": {
+    "eligible_examples": 88,
+    "flag_counts": {
+      "Missing argument keys": 28,
+      "Incorrect argument values": 58,
+      "Argument type mismatches": 5,
+      "Extra argument keys": 13,
+      "Incorrect call multiplicity": 3
+    }
+  }
+}
